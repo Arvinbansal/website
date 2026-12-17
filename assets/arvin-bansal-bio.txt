@@ -1,0 +1,9 @@
+Arvin Bansal | Speaker kit
+
+Short bio
+Arvin Bansal is a two-time enterprise CISO and creator of the TRACE Agentic AI Security Framework. He speaks on how leaders can secure AI in production, maintain business continuity through disruption, and connect cyber investments to business outcomes.
+
+Full bio
+Arvin Bansal has served as CISO at C&S Wholesale Grocers and Nissan Americas and led cloud security and data protection at Cencora. His experience spans financial services, healthcare distribution, retail, and manufacturing, including seven M&A transactions totaling more than $42 billion. He created TRACE to turn AI governance into decisions that teams can enforce and verify. Arvin has spoken at RSAC, Black Hat MEA, Google Cloud Next, Gartner, and Barcelona Cybersecurity Congress. He holds an MBA from Columbia Business School and is a Harvard Business School Program for Leadership Development alumnus.
+
+LinkedIn: https://www.linkedin.com/in/arvinbansal/
