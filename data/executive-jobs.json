@@ -1,0 +1,684 @@
+{
+  "generatedAt": "2026-12-20T13:42:50Z",
+  "lastChecked": "2026-12-20T13:42:50Z",
+  "lastUpdated": "2026-12-20T13:42:50Z",
+  "status": "ok",
+  "jobCount": 54,
+  "preservedLastGood": false,
+  "sources": [
+    {
+      "name": "Himalayas",
+      "ok": true,
+      "primary": true,
+      "matched": 43,
+      "elapsedSec": 51.48
+    },
+    {
+      "name": "Jobicy",
+      "ok": true,
+      "primary": true,
+      "matched": 3,
+      "elapsedSec": 4.2
+    },
+    {
+      "name": "Greenhouse",
+      "ok": true,
+      "primary": true,
+      "matched": 6,
+      "elapsedSec": 15.89
+    },
+    {
+      "name": "Lever",
+      "ok": true,
+      "primary": true,
+      "matched": 5,
+      "elapsedSec": 16.59
+    },
+    {
+      "name": "Ashby",
+      "ok": true,
+      "primary": true,
+      "matched": 1,
+      "elapsedSec": 7.06
+    },
+    {
+      "name": "Remotive",
+      "ok": true,
+      "primary": false,
+      "matched": 0,
+      "elapsedSec": 0.03
+    },
+    {
+      "name": "Remote OK",
+      "ok": true,
+      "primary": false,
+      "matched": 0,
+      "elapsedSec": 0.36
+    },
+    {
+      "name": "Arbeitnow",
+      "ok": true,
+      "primary": false,
+      "matched": 0,
+      "elapsedSec": 2.5
+    },
+    {
+      "name": "Working Nomads",
+      "ok": true,
+      "primary": false,
+      "matched": 0,
+      "elapsedSec": 0.09
+    },
+    {
+      "name": "USAJOBS",
+      "ok": true,
+      "primary": false,
+      "matched": 0,
+      "elapsedSec": 0.0
+    },
+    {
+      "name": "Adzuna",
+      "ok": true,
+      "primary": false,
+      "matched": 0,
+      "elapsedSec": 0.0
+    }
+  ],
+  "jobs": [
+    {
+      "id": "5707c04ba011f709",
+      "title": "Sr. Director of Information Security",
+      "company": "Stearns Bank N.A.",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-20",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/stearns-bank-n-a/jobs/sr-director-of-information-security?utm_source=api"
+    },
+    {
+      "id": "788293366cd2fc4b",
+      "title": "VP, Information Security",
+      "company": "Create Music Group",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-19",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/create-music-group/jobs/vp-information-security?utm_source=api"
+    },
+    {
+      "id": "7740d2b134cbc476",
+      "title": "Head of Corporate Security",
+      "company": "ABC Fitness",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-19",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/abc-fitness/jobs/head-of-corporate-security?utm_source=api"
+    },
+    {
+      "id": "ac2578caf440b5ed",
+      "title": "Field CISO",
+      "company": "Sentra",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "CISO",
+      "postedAt": "2026-12-19",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/sentra/jobs/field-ciso?utm_source=api"
+    },
+    {
+      "id": "ad876f8f7bca3075",
+      "title": "Director, Cybersecurity",
+      "company": "phData",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-19",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/phdata/jobs/director-cybersecurity?utm_source=api"
+    },
+    {
+      "id": "61013aca830ff53c",
+      "title": "Chief Information Security Officer (CISO)",
+      "company": "Fortive",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "CISO",
+      "postedAt": "2026-12-19",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/fortive/jobs/chief-information-security-officer-ciso?utm_source=api"
+    },
+    {
+      "id": "0472ffc7facf40f7",
+      "title": "Head of Security",
+      "company": "Rillet",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-18",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/169744-head-of-security-2"
+    },
+    {
+      "id": "fc5748feef2b088e",
+      "title": "Chief Information Security Officer",
+      "company": "Tract Capital Management, LP",
+      "location": "Denver, Colorado, United States",
+      "workplace": "onsite",
+      "category": "CISO",
+      "postedAt": "2026-12-18",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/tractcapitalmanagementlp/jobs/4332726009"
+    },
+    {
+      "id": "fa307bb527772df0",
+      "title": "VP Security Services",
+      "company": "Tanium",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-17",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/tanium/jobs/vp-security-services?utm_source=api"
+    },
+    {
+      "id": "8c432eadc44253cb",
+      "title": "VP, Head of Security",
+      "company": "Jobgether",
+      "location": "US",
+      "workplace": "onsite",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-16",
+      "source": "Lever",
+      "url": "https://jobs.lever.co/jobgether/5abea869-52ac-4396-a875-47049e53007b"
+    },
+    {
+      "id": "e2a7909b686897ca",
+      "title": "Fractional Chief Information Security Officer (Advisor Network)",
+      "company": "Arootah",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "CISO",
+      "postedAt": "2026-12-16",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/arootah/jobs/fractional-chief-information-security-officer-advisor-network?utm_source=api"
+    },
+    {
+      "id": "649d9dce2b85ac17",
+      "title": "Director, Information Security",
+      "company": "Carrot Fertility",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-16",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/carrot-fertility/jobs/director-information-security?utm_source=api"
+    },
+    {
+      "id": "56599a166b12a2b4",
+      "title": "Director of Information Security",
+      "company": "Jenzabar",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-16",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/jenzabar/jobs/director-of-information-security?utm_source=api"
+    },
+    {
+      "id": "74adbaf37520296b",
+      "title": "Chief Information Officer (CIO)",
+      "company": "Jobgether",
+      "location": "US",
+      "workplace": "onsite",
+      "category": "CIO",
+      "postedAt": "2026-12-16",
+      "source": "Lever",
+      "url": "https://jobs.lever.co/jobgether/47c141f8-f41e-4c9a-bbde-d9b5f0f23edc"
+    },
+    {
+      "id": "b2657dda82c15914",
+      "title": "Virtual Chief Information Security Officer (vCISO)",
+      "company": "VISTRADA",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "CISO",
+      "postedAt": "2026-12-15",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/vistrada/jobs/virtual-chief-information-security-officer-vciso?utm_source=api"
+    },
+    {
+      "id": "0d0ccd99b2efa72a",
+      "title": "Head of Security & Network Operations",
+      "company": "PDI Technologies",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-15",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/pdi-technologies/jobs/head-of-security-network-operations?utm_source=api"
+    },
+    {
+      "id": "4534b1b7f8efed0a",
+      "title": "Director, Cybersecurity Governance Risk and Compliance",
+      "company": "Natera",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-15",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/natera/jobs/director-cybersecurity-governance-risk-and-compliance?utm_source=api"
+    },
+    {
+      "id": "de43ab578a4d6385",
+      "title": "Director of Information Security",
+      "company": "Jobgether",
+      "location": "US",
+      "workplace": "onsite",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-15",
+      "source": "Lever",
+      "url": "https://jobs.lever.co/jobgether/6f09bf03-3ce1-44d4-b6cb-25c705681e65"
+    },
+    {
+      "id": "a4429dfab55f192b",
+      "title": "Chief Information Security Officer (CISO)",
+      "company": "Topstep",
+      "location": "Chicago, IL",
+      "workplace": "onsite",
+      "category": "CISO",
+      "postedAt": "2026-12-14",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/topsteptrader/jobs/8232130003"
+    },
+    {
+      "id": "c9153a8903652450",
+      "title": "Chief Information Security Officer (CISO)",
+      "company": "Topstep",
+      "location": "Omaha, NE",
+      "workplace": "onsite",
+      "category": "CISO",
+      "postedAt": "2026-12-14",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/topsteptrader/jobs/8232851003"
+    },
+    {
+      "id": "c64a124109901b28",
+      "title": "Head of Security",
+      "company": "vCluster Labs",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-12",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/vcluster-labs/jobs/head-of-security?utm_source=api"
+    },
+    {
+      "id": "378096053c0999f8",
+      "title": "Head of Information Security, Americas",
+      "company": "BSI",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-11",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/bsi/jobs/head-of-information-security-americas?utm_source=api"
+    },
+    {
+      "id": "c90e8ab893cab7c0",
+      "title": "Head of Information Security and Compliance",
+      "company": "Ayla Networks",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-11",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/ayla-networks/jobs/head-of-information-security-and-compliance?utm_source=api"
+    },
+    {
+      "id": "f3b70b74547de479",
+      "title": "Vice President, Managed Security Services",
+      "company": "Clearwater",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-10",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/clearwater/jobs/vice-president-managed-security-services?utm_source=api"
+    },
+    {
+      "id": "ef225bc31e968001",
+      "title": "Senior Director, Information Security",
+      "company": "HG Insights",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-10",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/hg-insights/jobs/senior-director-information-security?utm_source=api"
+    },
+    {
+      "id": "908a5da46d4e58aa",
+      "title": "SVP, Cybersecurity",
+      "company": "accesso",
+      "location": "United States",
+      "workplace": "onsite",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-10",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/accesso/jobs/5320833007"
+    },
+    {
+      "id": "2ceaa6a97faf6fd9",
+      "title": "Head of Security",
+      "company": "HeroDevs, Inc.",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-10",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/herodevs-inc/jobs/head-of-security?utm_source=api"
+    },
+    {
+      "id": "5a28b3db917d222a",
+      "title": "Chief Information Security Officer",
+      "company": "TiDB",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "CISO",
+      "postedAt": "2026-12-08",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/pingcap/jobs/4523963009"
+    },
+    {
+      "id": "6c324c46520ec7d2",
+      "title": "VP Security Strategy – Cybersecurity Leadership",
+      "company": "MastarRec",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-05",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/mastarrec/jobs/vp-security-strategy-cybersecurity-leadership?utm_source=api"
+    },
+    {
+      "id": "cfbac4f431a023c7",
+      "title": "Director, Cyber Security",
+      "company": "Ziply Fiber",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-03",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/ziply-fiber/jobs/director-cyber-security?utm_source=api"
+    },
+    {
+      "id": "110fa6edb091829c",
+      "title": "Director of Security, Mission Technologies ( Dir Security 2) - 31305 (McLean, VA",
+      "company": "HII",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-03",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/hii/jobs/director-of-security-mission-technologies-dir-security-2-31305-mclean-va?utm_source=api"
+    },
+    {
+      "id": "7051b68a94c94858",
+      "title": "Technology Senior Director, Cybersecurity",
+      "company": "HOME DEPOT U.S.A., INC.",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-02",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/home-depot-u-s-a-inc/jobs/technology-senior-director-cybersecurity?utm_source=api"
+    },
+    {
+      "id": "40e01a477981ebf3",
+      "title": "Deputy CISO",
+      "company": "Ethos",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "Deputy CISO",
+      "postedAt": "2026-12-02",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/ethos/jobs/deputy-ciso?utm_source=api"
+    },
+    {
+      "id": "99026dc84399a55a",
+      "title": "Chief Information Security Officer (Part-time)",
+      "company": "PingCAP",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "CISO",
+      "postedAt": "2026-12-02",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/pingcap/jobs/chief-information-security-officer-part-time?utm_source=api"
+    },
+    {
+      "id": "0f0b46875b77826b",
+      "title": "Chief Information Officer",
+      "company": "Joyce University",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "CIO",
+      "postedAt": "2026-12-02",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/joyce-university/jobs/chief-information-officer?utm_source=api"
+    },
+    {
+      "id": "cb3bec9281f01554",
+      "title": "VP, Security",
+      "company": "Stord",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-01",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/stord/jobs/vp-security?utm_source=api"
+    },
+    {
+      "id": "fd20382610fe3bdb",
+      "title": "Director of Cyber Security",
+      "company": "RapidFort, Inc.",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-01",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/rapidfort-inc/jobs/director-of-cyber-security?utm_source=api"
+    },
+    {
+      "id": "bc7053b7f13f49d7",
+      "title": "Chief Information Security Officer",
+      "company": "IANS",
+      "location": "125 High Street, Boston, MA",
+      "workplace": "onsite",
+      "category": "CISO",
+      "postedAt": "2026-12-01",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/ians/jobs/5311935007"
+    },
+    {
+      "id": "ba18347b9f3c2e33",
+      "title": "VP of Information Security",
+      "company": "Student Choice",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-11-30",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/student-choice/jobs/vp-of-information-security?utm_source=api"
+    },
+    {
+      "id": "7aea8919179f2986",
+      "title": "Chief Information Security Officer",
+      "company": "Xerox",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "CISO",
+      "postedAt": "2026-11-30",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/xerox/jobs/chief-information-security-officer?utm_source=api"
+    },
+    {
+      "id": "c5611163c3ee91d9",
+      "title": "Chief Information Security Officer (CISO)",
+      "company": "Innovaccer",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "CISO",
+      "postedAt": "2026-11-28",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/innovaccer/jobs/chief-information-security-officer-ciso?utm_source=api"
+    },
+    {
+      "id": "84ca6adbbcb02c44",
+      "title": "Head of Information Security",
+      "company": "Way",
+      "location": "Austin",
+      "workplace": "onsite",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-11-27",
+      "source": "Lever",
+      "url": "https://jobs.lever.co/Way/6f686752-a895-430e-a3c6-ebea8f1c039d"
+    },
+    {
+      "id": "54280c1002202267",
+      "title": "Director of Security, Compliance & IT",
+      "company": "Gaggle Net, Inc.",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-11-24",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/gaggle-net-inc/jobs/director-of-security-compliance-it?utm_source=api"
+    },
+    {
+      "id": "0daee7b4163ba105",
+      "title": "Head of Information Security",
+      "company": "Too Lost",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-11-21",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/too-lost/jobs/head-of-information-security?utm_source=api"
+    },
+    {
+      "id": "c0808cae32907d36",
+      "title": "Director of Cybersecurity Advisory",
+      "company": "STN Incorporated",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-11-21",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/stn-incorporated/jobs/director-of-cybersecurity-advisory?utm_source=api"
+    },
+    {
+      "id": "8e1daea9a507bfa3",
+      "title": "VP, Information Security",
+      "company": "Planview GmbH, Software & Consulting",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-11-20",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/planview-gmbh-software-consulting/jobs/vp-information-security?utm_source=api"
+    },
+    {
+      "id": "cd4185ae7e11dc11",
+      "title": "Vice President of Information Technology and Security",
+      "company": "SheerID",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-11-19",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/sheerid/jobs/vice-president-of-information-technology-and-security?utm_source=api"
+    },
+    {
+      "id": "f489a1872ca2e523",
+      "title": "Field CISO",
+      "company": "Halcyon",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "CISO",
+      "postedAt": "2026-11-19",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/halcyon/jobs/field-ciso?utm_source=api"
+    },
+    {
+      "id": "0a0405ae0904309b",
+      "title": "Director of Information Security, Center of Excellence",
+      "company": "CampusWorks, Inc.",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-11-19",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/campusworks-inc/jobs/director-of-information-security-center-of-excellence?utm_source=api"
+    },
+    {
+      "id": "d238178067bace57",
+      "title": "Chief Information Security Officer",
+      "company": "Decentralized Masters",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "CISO",
+      "postedAt": "2026-11-19",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/decentralized-masters/jobs/chief-information-security-officer?utm_source=api"
+    },
+    {
+      "id": "4a860de947f9e93e",
+      "title": "Chief Information Security Officer (CISO), RFA",
+      "company": "Titan",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "CISO",
+      "postedAt": "2026-11-13",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/titan-msp/77bdebc5-73cf-45ca-9ced-945aba617a16"
+    },
+    {
+      "id": "a7fa155535ebd633",
+      "title": "Chief Information Security Officer",
+      "company": "Matter Health",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "CISO",
+      "postedAt": "2026-11-11",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/matter-health/jobs/chief-information-security-officer?utm_source=api"
+    },
+    {
+      "id": "a5a5f43c179f736c",
+      "title": "Director of Cybersecurity",
+      "company": "Slate",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-10-27",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/slate-auto/jobs/director-of-cybersecurity?utm_source=api"
+    },
+    {
+      "id": "165f46e2d417d484",
+      "title": "Chief Information Security Officer (CISO)",
+      "company": "Stand Together",
+      "location": "Arlington, VA",
+      "workplace": "onsite",
+      "category": "CISO",
+      "postedAt": "2026-10-20",
+      "source": "Lever",
+      "url": "https://jobs.lever.co/standtogether/3ce9581e-0434-4720-962c-e8003096c35e"
+    }
+  ],
+  "notes": "USA executive cybersecurity roles refreshed daily from public job APIs. Aggregator listings keep the source URL required by Himalayas, Jobicy, Remotive, and Remote OK. ATS boards link to the original posting."
+}
