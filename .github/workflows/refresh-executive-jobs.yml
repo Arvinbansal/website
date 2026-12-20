@@ -1,0 +1,43 @@
+name: Refresh executive cybersecurity jobs
+
+on:
+  schedule:
+    # Once a day at 11:17 UTC, after most US overnight posting cycles.
+    - cron: "17 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-executive-jobs
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Fetch USA executive cybersecurity jobs
+        env:
+          HIMALAYAS_API_KEY: ${{ secrets.HIMALAYAS_API_KEY }}
+          JOBICY_API_KEY: ${{ secrets.JOBICY_API_KEY }}
+          USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
+          USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+        run: python3 scripts/fetch_executive_jobs.py
+
+      - name: Commit refreshed listings
+        run: |
+          if git diff --quiet -- data/executive-jobs.json; then
+            echo "No listing changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/executive-jobs.json
+          git commit -m "Refresh USA executive cybersecurity job listings"
+          git push
