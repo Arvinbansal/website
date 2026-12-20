@@ -171,11 +171,11 @@
     statusEl.textContent = "Unavailable";
     summaryEl.textContent = "The listings file could not be loaded.";
     setBanner(
-      "The jobs dataset could not be loaded. Refresh the page, or try again after the next daily update.",
+      "The public listings dataset could not be loaded. Refresh the page, or try again after the next daily update.",
       "error"
     );
     listEl.innerHTML =
-      '<article class="card job-empty"><h3>Listings unavailable</h3><p>The page could not read the stored job file. The rest of the site is still available from the main navigation.</p></article>';
+      '<article class="card job-empty"><h3>Listings unavailable</h3><p>The page could not read the stored public listings file. The rest of the site is still available from the main navigation.</p></article>';
   }
 
   function renderIfFiltersChanged() {
