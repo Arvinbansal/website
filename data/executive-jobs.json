@@ -1,73 +1,73 @@
 {
-  "generatedAt": "2026-12-20T13:42:50Z",
-  "lastChecked": "2026-12-20T13:42:50Z",
-  "lastUpdated": "2026-12-20T13:42:50Z",
+  "generatedAt": "2026-12-21T11:58:08Z",
+  "lastChecked": "2026-12-21T11:58:08Z",
+  "lastUpdated": "2026-12-21T11:58:08Z",
   "status": "ok",
-  "jobCount": 54,
+  "jobCount": 56,
   "preservedLastGood": false,
   "sources": [
     {
       "name": "Himalayas",
       "ok": true,
       "primary": true,
-      "matched": 43,
-      "elapsedSec": 51.48
+      "matched": 44,
+      "elapsedSec": 55.2
     },
     {
       "name": "Jobicy",
       "ok": true,
       "primary": true,
-      "matched": 3,
-      "elapsedSec": 4.2
+      "matched": 2,
+      "elapsedSec": 4.36
     },
     {
       "name": "Greenhouse",
       "ok": true,
       "primary": true,
       "matched": 6,
-      "elapsedSec": 15.89
+      "elapsedSec": 19.09
     },
     {
       "name": "Lever",
       "ok": true,
       "primary": true,
-      "matched": 5,
-      "elapsedSec": 16.59
+      "matched": 6,
+      "elapsedSec": 20.97
     },
     {
       "name": "Ashby",
       "ok": true,
       "primary": true,
       "matched": 1,
-      "elapsedSec": 7.06
+      "elapsedSec": 7.55
     },
     {
       "name": "Remotive",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 0.03
+      "elapsedSec": 0.11
     },
     {
       "name": "Remote OK",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 0.36
+      "elapsedSec": 1.2
     },
     {
       "name": "Arbeitnow",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 2.5
+      "elapsedSec": 2.64
     },
     {
       "name": "Working Nomads",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 0.09
+      "elapsedSec": 0.36
     },
     {
       "name": "USAJOBS",
@@ -85,6 +85,28 @@
     }
   ],
   "jobs": [
+    {
+      "id": "1e3657fd4d69b062",
+      "title": "Senior Director Information Security -FedRAMP - Remote",
+      "company": "Akamai Technologies",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-21",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/akamai-technologies/jobs/senior-director-information-security-fedramp-remote?utm_source=api"
+    },
+    {
+      "id": "5a139e3cccf864c0",
+      "title": "IT Director/CISO",
+      "company": "Jobgether",
+      "location": "US",
+      "workplace": "onsite",
+      "category": "CISO",
+      "postedAt": "2026-12-21",
+      "source": "Lever",
+      "url": "https://jobs.lever.co/jobgether/4e2b0cf2-602a-4eb7-9aa4-cb642a72f7bb"
+    },
     {
       "id": "5707c04ba011f709",
       "title": "Sr. Director of Information Security",
