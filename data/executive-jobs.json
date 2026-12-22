@@ -1,73 +1,73 @@
 {
-  "generatedAt": "2026-12-21T11:58:08Z",
-  "lastChecked": "2026-12-21T11:58:08Z",
-  "lastUpdated": "2026-12-21T11:58:08Z",
+  "generatedAt": "2026-12-22T11:56:28Z",
+  "lastChecked": "2026-12-22T11:56:28Z",
+  "lastUpdated": "2026-12-22T11:56:28Z",
   "status": "ok",
-  "jobCount": 56,
+  "jobCount": 55,
   "preservedLastGood": false,
   "sources": [
     {
       "name": "Himalayas",
       "ok": true,
       "primary": true,
-      "matched": 44,
-      "elapsedSec": 55.2
+      "matched": 43,
+      "elapsedSec": 58.85
     },
     {
       "name": "Jobicy",
       "ok": true,
       "primary": true,
       "matched": 2,
-      "elapsedSec": 4.36
+      "elapsedSec": 4.48
     },
     {
       "name": "Greenhouse",
       "ok": true,
       "primary": true,
-      "matched": 6,
-      "elapsedSec": 19.09
+      "matched": 5,
+      "elapsedSec": 16.74
     },
     {
       "name": "Lever",
       "ok": true,
       "primary": true,
       "matched": 6,
-      "elapsedSec": 20.97
+      "elapsedSec": 30.76
     },
     {
       "name": "Ashby",
       "ok": true,
       "primary": true,
       "matched": 1,
-      "elapsedSec": 7.55
+      "elapsedSec": 7.71
     },
     {
       "name": "Remotive",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 0.11
+      "elapsedSec": 0.08
     },
     {
       "name": "Remote OK",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 1.2
+      "elapsedSec": 0.5
     },
     {
       "name": "Arbeitnow",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 2.64
+      "elapsedSec": 2.59
     },
     {
       "name": "Working Nomads",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 0.36
+      "elapsedSec": 0.62
     },
     {
       "name": "USAJOBS",
@@ -306,17 +306,6 @@
       "url": "https://jobs.lever.co/jobgether/6f09bf03-3ce1-44d4-b6cb-25c705681e65"
     },
     {
-      "id": "a4429dfab55f192b",
-      "title": "Chief Information Security Officer (CISO)",
-      "company": "Topstep",
-      "location": "Chicago, IL",
-      "workplace": "onsite",
-      "category": "CISO",
-      "postedAt": "2026-12-14",
-      "source": "Greenhouse",
-      "url": "https://job-boards.greenhouse.io/topsteptrader/jobs/8232130003"
-    },
-    {
       "id": "c9153a8903652450",
       "title": "Chief Information Security Officer (CISO)",
       "company": "Topstep",
@@ -326,6 +315,17 @@
       "postedAt": "2026-12-14",
       "source": "Greenhouse",
       "url": "https://job-boards.greenhouse.io/topsteptrader/jobs/8232851003"
+    },
+    {
+      "id": "a4429dfab55f192b",
+      "title": "Chief Information Security Officer (CISO)",
+      "company": "Topstep",
+      "location": "Chicago, IL",
+      "workplace": "onsite",
+      "category": "CISO",
+      "postedAt": "2026-12-14",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/topsteptrader/jobs/8232130003"
     },
     {
       "id": "c64a124109901b28",
@@ -381,17 +381,6 @@
       "postedAt": "2026-12-10",
       "source": "Himalayas",
       "url": "https://himalayas.app/companies/hg-insights/jobs/senior-director-information-security?utm_source=api"
-    },
-    {
-      "id": "908a5da46d4e58aa",
-      "title": "SVP, Cybersecurity",
-      "company": "accesso",
-      "location": "United States",
-      "workplace": "onsite",
-      "category": "VP / Head of Security",
-      "postedAt": "2026-12-10",
-      "source": "Greenhouse",
-      "url": "https://job-boards.greenhouse.io/accesso/jobs/5320833007"
     },
     {
       "id": "2ceaa6a97faf6fd9",
