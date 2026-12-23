@@ -1,0 +1,11 @@
+# Executive jobs: direct company coverage
+The daily GitHub Actions feed combines existing public ATS boards with an expanded set of named public-company career sites (five SmartRecruiters and four Workday). The existing aggregator results remain available, visibly differentiated from direct employer postings; Jobgether is an aggregator even when accessed via Lever. A government source remains separate.
+
+Market categories are independently sourced, not inferred from employer name:
+- Nasdaq-listed: Nasdaq Trader [symbol directory](https://www.nasdaqtrader.com/Trader.aspx?id=SymbolDirDefs), excluding ETF and test issue symbols. This is listed securities, not the Nasdaq-100.
+- S&P 500 tracker holding (IVV): [iShares S&P 500 ETF](https://www.ishares.com/us/products/239726/ishares-core-s-p-500-etf) current public holdings, a proxy, not official index constituent data.
+- Dow Jones tracker holding (DIA): [State Street Dow Jones ETF](https://www.ssga.com/us/en/individual/etfs/state-street-spdr-dow-jones-industrial-average-etf-trust-dia) current public holdings, a proxy. If its workbook format changes or any source cannot be retrieved, that group is left unclassified. The feed does not publish these constituent lists, only matching job labels and source counts.
+
+The set of mapped employer boards is finite and explicitly configured, **not all listed employers**. A market universe contains thousands of securities including multiple securities per company, and no universal company career API exists. Coverage reports board attempts, successes, failures, capped queries and market-source health. A zero result is not proof a company has no opening, especially when queries are capped or its board is not mapped. Workday uses the public career-site search request, not a supported partner API; failure is recorded and no access controls are bypassed. SmartRecruiters posting links come from public posting details. 
+Only USA executive roles matching the existing role classifier are displayed. Additional mappings should be verified against the employer's own public careers site before inclusion and reviewed for access restrictions. Keep source URLs and do not republish descriptions. No credentials are used by the new sources.
+Tests: `python -m unittest discover -s tests`. 
