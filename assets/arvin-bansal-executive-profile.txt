@@ -1,31 +1,54 @@
-ARVIN BANSAL
-Executive cybersecurity and technology leader | Two time CISO
-New York / New Jersey
+ARVIN BANSAL | TWO TIME ENTERPRISE CISO
+New York / New Jersey · Columbia MBA in Finance · Harvard Business School PLD alumnus
+https://www.arvinbansal.com/recruiter.html
 
-VALUE PROPOSITION
-Enterprise risk leadership, cyber resilience, M&A integration, secure AI adoption and financial discipline.
+EXECUTIVE SUMMARY
+Two time CISO at C&S and Nissan Americas; leadership across 100+ security resources, seven M&A transactions totaling $42B+, enterprise IT service delivery, AI security and cyber defense. Reduced security technology and vendor spend by 30% while increasing coverage.
 
-SELECTED EXPERIENCE
-C&S Family of Companies — CISO & VP, IS Security and Service Delivery
-Nissan Americas — CISO
-Earlier enterprise experience in cloud and data security, risk and technology at Cencora, Citigroup, Verizon, Experian and Willis Towers Watson.
+INDUSTRY FIT
+FINANCIAL SERVICES & CREDIT DATA | Nearly a decade at Citi
+Citigroup · 2004–2013; Experian · 2013–2014
+Global security operations manager; risk and information security manager
+Led security operations across the US, London and Manila; secured transaction-supporting file-transfer operations; supported the separation of Travelers to MetLife. At Experian, led risk and information security in a regulated credit-data environment.
 
-CAREER SCOPE
-• Two enterprise CISO roles
-• Led security organizations of 100+ people
-• Supported seven M&A transactions valued at more than $42 billion
-• Experience at C&S, a $30 billion enterprise
-• 30% reduction in security technology and vendor spend while expanding coverage
-• CISSP
-• Creator of TRACE, a framework for governing and securing agentic AI
+HEALTHCARE, PHARMA & LIFE SCIENCES | About five years + vCISO
+Cencora (AmerisourceBergen) · 2017–2022; Fresenius · vCISO engagement, 2023
+Senior director, Cloud Security and Data Protection; consulting vCISO
+Protected 10B+ sensitive records across regulated data environments; led security integration for $6.5B Alliance Healthcare acquisition; delivered OT security across 35+ pharmaceutical warehouses. Fresenius advisory included security strategy and OT incident response.
 
-EDUCATION & RECOGNITION
-Columbia Business School MBA; Harvard Business School PLD alumnus
-2026 New York CISO ORBIE finalist, Large Enterprise: https://feature.orbie.org/newyorkciso/2026/finalists/large-enterprise/arvin-bansal
-RSAC: https://www.rsaconference.com/experts/arvin-bansal
-Barcelona Cybersecurity Congress: https://www.barcelonacybersecuritycongress.com/activities/your-ai-agents-can-act-without-you-can-you-see-them-control-them-and-stop-them/
+RETAIL, GROCERY & SUPPLY CHAIN | 3+ years as enterprise CISO
+C&S Family of Companies · 2023–2026
+Enterprise CISO and IT service delivery executive
+Led cybersecurity and IT service delivery across food distribution and retail, including SpartanNash integration; established global 24×7 cyber defense; reduced security technology and vendor spend by 30% while expanding coverage; modernized identity and recovery readiness.
+
+AUTOMOTIVE & INDUSTRIAL | Americas CISO
+Nissan Motor Corporation · 2022–2023
+CISO, Americas
+Delivered the first cohesive Americas cybersecurity strategy in seven months, tied to the ten largest business risks; established security-by-design standards for connected vehicles and manufacturing environments.
+
+INSURANCE, RISK & PROFESSIONAL SERVICES | Global merger leadership
+Willis Towers Watson · 2014–2016
+Director, Risk Management and Cybersecurity
+Led cybersecurity through the $18B merger of equals, including pre-close assessment, Day One readiness and integration; built global security operations across three regions and 11 locations.
+
+TELECOMMUNICATIONS & TECHNOLOGY | Enterprise cybersecurity transformation
+Verizon · 2016–2017; earlier engineering at Lucent Technologies (now Nokia) and Gerber Technology
+Director, Cybersecurity Strategy and Risk; earlier engineering and technology roles
+Unified cybersecurity strategies across wireless, network and landline businesses; cut application vulnerabilities by 62%; led security due diligence for the $4.8B Yahoo acquisition.
+
+WHAT TO SHARE WITH THE HIRING LEADER
+CIO/CTO: Global security operations, architecture, identity, cloud, IT service delivery and AI security.
+CEO/COO: Business resilience, continuity through disruption and M&A.
+CFO: Financial discipline, M&A diligence, technology optimization and Columbia MBA.
+CRO/Audit Committee: Executive risk reporting, financial risk quantification, regulated environments and crisis leadership.
+
+PUBLIC EVIDENCE
+Executive cases: https://www.arvinbansal.com/case-studies.html
+TRACE: https://www.arvinbansal.com/trace.html
+Google Cloud CISO as CFO: https://cloud.withgoogle.com/cloudsecurity/podcast/ep277-ciso-as-cfo-from-citi-to-celery-its-all-about-the-cabbage/
+New York CISO ORBIE finalist: https://feature.orbie.org/newyorkciso/2026/finalists/large-enterprise/arvin-bansal
+Speaking and media: https://www.arvinbansal.com/speaking.html
 
 CONNECT
-https://www.arvinbansal.com
 https://www.linkedin.com/in/arvinbansal/
 https://calendar.app.google/5Mmu8vaWxjbHfA266
