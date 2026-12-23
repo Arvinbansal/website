@@ -9,6 +9,9 @@
   const roleEl = document.getElementById("filter-role");
   const locationEl = document.getElementById("filter-location");
   const formEl = document.getElementById("job-filters");
+  const sourceEl = document.getElementById("filter-source");
+  const marketEl = document.getElementById("filter-market");
+  const coverageEl = document.getElementById("coverage-info");
 
   let jobs = [];
   let payload = null;
@@ -51,15 +54,32 @@
     bannerEl.className = "jobs-banner " + (kind || "");
   }
 
+  function sourceType(job) {
+    if (["direct", "government", "aggregator"].includes(job.sourceType)) return job.sourceType;
+    if (String(job.company||"").toLowerCase().includes("jobgether")) return "aggregator";
+    if (["Greenhouse","Lever","Ashby","Employer career site"].includes(job.source)) return "direct";
+    if (job.source === "USAJOBS") return "government";
+    return "aggregator";
+  }
+  function sourceLabel(job) {
+    const type = sourceType(job);
+    return type === "direct" ? "Direct employer" : type === "government" ? "Government career site" : "Third party discovery";
+  }
   function matches(job) {
     const q = (queryEl.value || "").trim().toLowerCase();
     const role = roleEl.value;
     const location = locationEl.value;
+    const source = sourceEl.value;
+    const market = marketEl.value;
+    const groups = Array.isArray(job.marketGroups) ? job.marketGroups : [];
+    if (source && sourceType(job) !== source) return false;
+    if (market === "unclassified" && groups.length) return false;
+    if (market && market !== "unclassified" && !groups.includes(market)) return false;
     if (role && job.category !== role) return false;
     if (location === "remote" && job.workplace !== "remote") return false;
     if (location === "onsite" && job.workplace === "remote") return false;
     if (!q) return true;
-    const haystack = [job.title, job.company, job.location, job.category, job.source]
+    const haystack = [job.title, job.company, job.location, job.category, job.source, job.ticker, ...groups]
       .join(" ")
       .toLowerCase();
     return haystack.includes(q);
@@ -68,12 +88,13 @@
   let lastFilterKey = "";
 
   function filterKey() {
-    return [queryEl.value, roleEl.value, locationEl.value].join("\0");
+    return [queryEl.value, roleEl.value, locationEl.value, sourceEl.value, marketEl.value].join("\0");
   }
 
   function render() {
     lastFilterKey = filterKey();
-    const visible = jobs.filter(matches);
+    const rank = job => sourceType(job) === "direct" ? 0 : sourceType(job) === "government" ? 1 : 2;
+    const visible = jobs.filter(matches).sort((a,b) => rank(a)-rank(b) || String(b.postedAt||"").localeCompare(String(a.postedAt||"")));
     countEl.textContent = String(jobs.length);
     if (!jobs.length) {
       summaryEl.textContent = "No USA executive cybersecurity roles are available right now.";
@@ -98,7 +119,7 @@
           '<p class="label">' +
           escapeHtml(job.category) +
           " · " +
-          escapeHtml(job.source) + (["Greenhouse","Lever","Ashby","Employer career site"].includes(job.source) ? " · Employer board" : " · Discovery source") +
+          escapeHtml(job.source) + " · " + sourceLabel(job) +
           "</p>" +
           "<h3><a href=\"" +
           escapeAttr(job.url) +
@@ -110,6 +131,7 @@
           " · " +
           escapeHtml(job.location) +
           "</p>" +
+          (Array.isArray(job.marketGroups) && job.marketGroups.length ? '<p class="meta">' + escapeHtml((job.ticker ? job.ticker + " · " : "") + job.marketGroups.join(" · ")) + "</p>" : "") +
           '<p class="meta">' +
           posted +
           "</p>" +
@@ -141,6 +163,20 @@
   function applyPayload(data) {
     payload = data || {};
     jobs = Array.isArray(payload.jobs) ? payload.jobs.filter(job => job && safeJobUrl(job.url)) : [];
+    const direct = jobs.filter(job => sourceType(job) === "direct").length;
+    const govt = jobs.filter(job => sourceType(job) === "government").length;
+    const classified = jobs.filter(job => Array.isArray(job.marketGroups) && job.marketGroups.length).length;
+    const coverage = payload.coverage;
+    let note = `${direct} direct employer listings · ${govt} government listings · ${jobs.length-direct-govt} discovery listings · ${classified} market-classified roles`;
+    if (coverage && Number.isFinite(coverage.boardsAttempted)) {
+      note += ` | ${coverage.boardsSucceeded} of ${coverage.boardsAttempted} employer boards refreshed.`;
+      if (Number.isFinite(coverage.mappedTickers)) note += ` ${coverage.mappedTickers} listed-company ticker mappings configured.`;
+      if (Array.isArray(coverage.marketSources)) note += " Market sources: " + coverage.marketSources.map(r => `${r.group}: ${r.ok ? r.securityCount + " securities" : "unavailable"}`).join("; ") + ".";
+      if (coverage.boardsFailed) note += ` ${coverage.boardsFailed} failed.`;
+      if (coverage.boardsTruncated) note += ` ${coverage.boardsTruncated} returned partial results.`;
+      if (coverage.scope) note += ` ${coverage.scope}`;
+    } else { note += " | Public-market classification and board coverage will populate after the next enhanced refresh."; }
+    coverageEl.textContent = note;
     updatedEl.textContent = payload.lastUpdated
       ? formatDate(String(payload.lastUpdated).slice(0, 10))
       : "—";
@@ -172,6 +208,7 @@
   }
 
   function showLoadError() {
+    coverageEl.textContent = "Source coverage unavailable.";
     countEl.textContent = "0";
     updatedEl.textContent = "—";
     statusEl.textContent = "Unavailable";

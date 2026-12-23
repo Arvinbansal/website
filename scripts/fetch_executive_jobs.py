@@ -19,11 +19,13 @@ import urllib.request
 from datetime import datetime, timezone
 from html import unescape
 from pathlib import Path
+from direct_employers import (BOARD_TICKERS, BOARD_RESULTS, record_board, smart_jobs,
+    workday_jobs, load_market_groups, annotate_jobs, coverage_report)
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = ROOT / "data" / "executive-jobs.json"
 USER_AGENT = (
-    "ArvinBansalJobsBot/1.0 (+https://github.com/arvinbansal1/website; "
+    "ArvinBansalJobsBot/1.0 (+https://github.com/Arvinbansal/website; "
     "executive cybersecurity listings)"
 )
 MIN_HEALTHY_JOBS = 8
@@ -235,7 +237,7 @@ def http_get(url: str, headers: dict | None = None, retries: int = 3) -> tuple[i
             if exc.code in {429, 500, 502, 503, 504} and attempt < retries - 1:
                 retry_after = exc.headers.get("Retry-After") if exc.headers else None
                 wait = float(retry_after) if retry_after and retry_after.isdigit() else (2 ** attempt) * 2
-                log(f"  retry {url} after HTTP {exc.code}, waiting {wait:.0f}s")
+                log(f"  retry {urllib.parse.urlsplit(url).hostname} after HTTP {exc.code}, waiting {wait:.0f}s")
                 sleep_politely(min(wait, 30))
                 continue
             body = exc.read() if exc.fp else b""
@@ -246,13 +248,13 @@ def http_get(url: str, headers: dict | None = None, retries: int = 3) -> tuple[i
                 sleep_politely((2 ** attempt) * 1.5)
                 continue
             raise
-    raise RuntimeError(f"request failed: {url}: {last_error}")
+    raise RuntimeError("request failed") from last_error
 
 
 def get_json(url: str, headers: dict | None = None) -> object:
     status, body = http_get(url, headers=headers)
     if status != 200:
-        raise RuntimeError(f"HTTP {status} for {url}")
+        raise RuntimeError(f"HTTP {status}")
     return json.loads(body.decode("utf-8"))
 
 
@@ -454,11 +456,14 @@ def make_job(
     description: str = "",
     remote_flag: object = None,
     extra_location: str = "",
+    ticker: str = "",
+    origin: str = "",
 ) -> dict | None:
     title = clean_text(title)
     company = display_company(company) or "Unknown company"
     url = clean_text(url)
-    if not title or not url.startswith("http"):
+    parsed = urllib.parse.urlsplit(url)
+    if not title or parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password:
         return None
     category = classify_role(title, company, description)
     if not category:
@@ -477,6 +482,9 @@ def make_job(
         "category": category,
         "postedAt": posted_at,
         "source": source,
+        "sourceType": origin or ("direct" if source in {"Greenhouse","Lever","Ashby","Workday","SmartRecruiters"} else "government" if source == "USAJOBS" else "aggregator"),
+        "ticker": ticker or None,
+        "marketGroups": [],
         "url": url,
     }
 
@@ -486,6 +494,8 @@ def source_rank(source: str) -> int:
         "Greenhouse": 0,
         "Lever": 1,
         "Ashby": 2,
+        "SmartRecruiters": 2,
+        "Workday": 2,
         "USAJOBS": 3,
         "Adzuna": 4,
         "Himalayas": 5,
@@ -529,7 +539,7 @@ def companies_match(left: str, right: str) -> bool:
 
 
 def dedupe(jobs: list[dict]) -> list[dict]:
-    ranked = sorted(jobs, key=lambda item: (source_rank(item["source"]), item.get("postedAt") or ""))
+    ranked = sorted(jobs, key=lambda item: (item.get("sourceType") != "direct", source_rank(item["source"]), item.get("postedAt") or ""))
     kept: list[dict] = []
     for job in ranked:
         duplicate = None
@@ -537,7 +547,7 @@ def dedupe(jobs: list[dict]) -> list[dict]:
             same_company = companies_match(job["company"], existing["company"])
             same_title = titles_match(job["title"], existing["title"])
             same_location = compact(job["location"]) == compact(existing["location"])
-            ats_pair = {job["source"], existing["source"]} <= {"Greenhouse", "Lever", "Ashby"}
+            ats_pair = job.get("sourceType") == existing.get("sourceType") == "direct"
             if same_company and same_title and (same_location or not ats_pair):
                 duplicate = existing
                 break
@@ -721,9 +731,14 @@ def fetch_greenhouse() -> list[dict]:
         try:
             payload = get_json(url)
         except Exception as exc:  # noqa: BLE001
-            log(f"  greenhouse {token}: {exc}")
+            log(f"  greenhouse {token}: {type(exc).__name__}")
+            record_board("Greenhouse",token,False)
             sleep_politely(0.35)
             continue
+        if not isinstance(payload, dict) or not isinstance(payload.get("jobs"), list):
+            record_board("Greenhouse",token,False)
+            continue
+        before = len(jobs)
         company_fallback = COMPANY_DISPLAY.get(token, token.replace("-", " ").title())
         for item in payload.get("jobs") or []:
             location = item.get("location") or {}
@@ -732,11 +747,12 @@ def fetch_greenhouse() -> list[dict]:
                 company=item.get("company_name") or company_fallback,
                 location=location,
                 url=item.get("absolute_url") or "",
-                source="Greenhouse",
+                source="Greenhouse", ticker=BOARD_TICKERS.get(token,""),
                 posted=item.get("updated_at") or item.get("first_published"),
             )
             if job:
                 jobs.append(job)
+        record_board("Greenhouse",token,True,len(jobs)-before)
         sleep_politely(0.35)
     return jobs
 
@@ -748,12 +764,15 @@ def fetch_lever() -> list[dict]:
         try:
             payload = get_json(url)
         except Exception as exc:  # noqa: BLE001
-            log(f"  lever {token}: {exc}")
+            log(f"  lever {token}: {type(exc).__name__}")
+            record_board("Lever",token,False)
             sleep_politely(0.4)
             continue
         if not isinstance(payload, list):
+            record_board("Lever",token,False)
             sleep_politely(0.4)
             continue
+        before = len(jobs)
         for item in payload:
             categories = item.get("categories") or {}
             location = categories.get("location") or item.get("workplaceType") or ""
@@ -770,13 +789,15 @@ def fetch_lever() -> list[dict]:
                 company=item.get("company") or COMPANY_DISPLAY.get(token, token),
                 location=location,
                 url=item.get("hostedUrl") or item.get("applyUrl") or "",
-                source="Lever",
+                source="Lever", ticker=BOARD_TICKERS.get(token,""),
+                origin="aggregator" if token == "jobgether" else "direct",
                 posted=item.get("createdAt"),
                 description=item.get("descriptionPlain") or "",
                 extra_location=extra,
             )
             if job:
                 jobs.append(job)
+        record_board("Lever",token,True,len(jobs)-before)
         sleep_politely(0.45)
     return jobs
 
@@ -788,9 +809,14 @@ def fetch_ashby() -> list[dict]:
         try:
             payload = get_json(url)
         except Exception as exc:  # noqa: BLE001
-            log(f"  ashby {token}: {exc}")
+            log(f"  ashby {token}: {type(exc).__name__}")
+            record_board("Ashby",token,False)
             sleep_politely(0.35)
             continue
+        if not isinstance(payload, dict) or not isinstance(payload.get("jobs"), list):
+            record_board("Ashby",token,False)
+            continue
+        before = len(jobs)
         for item in payload.get("jobs") or []:
             if item.get("isListed") is False:
                 continue
@@ -810,6 +836,7 @@ def fetch_ashby() -> list[dict]:
             )
             if job:
                 jobs.append(job)
+        record_board("Ashby",token,True,len(jobs)-before)
         sleep_politely(0.35)
     return jobs
 
@@ -890,6 +917,8 @@ def fetch_adzuna() -> list[dict]:
 
 
 SOURCES = [
+    ("SmartRecruiters", lambda: smart_jobs(get_json, make_job, sleep_politely), True),
+    ("Workday", lambda: workday_jobs(make_job, sleep_politely, USER_AGENT, REQUEST_TIMEOUT), True),
     ("Himalayas", fetch_himalayas, True),
     ("Jobicy", fetch_jobicy, True),
     ("Greenhouse", fetch_greenhouse, True),
@@ -915,6 +944,8 @@ def main() -> int:
     previous = load_previous()
     previous_jobs = previous.get("jobs") if isinstance(previous.get("jobs"), list) else []
     checked_at = utc_now()
+    BOARD_RESULTS.clear()
+    memberships, market_reports = load_market_groups(http_get)
     collected: list[dict] = []
     source_reports = []
     successes = 0
@@ -925,12 +956,15 @@ def main() -> int:
         started = time.time()
         try:
             found = fetcher()
-            successes += 1
+            board_rows = [row for row in BOARD_RESULTS.values() if row["source"] == name]
+            source_ok = not board_rows or any(row["ok"] for row in board_rows)
+            successes += int(source_ok)
+            failures += int(not source_ok)
             collected.extend(found)
             source_reports.append(
                 {
                     "name": name,
-                    "ok": True,
+                    "ok": source_ok,
                     "primary": primary,
                     "matched": len(found),
                     "elapsedSec": round(time.time() - started, 2),
@@ -945,14 +979,16 @@ def main() -> int:
                     "ok": False,
                     "primary": primary,
                     "matched": 0,
-                    "error": str(exc)[:240],
+                    "error": type(exc).__name__,
                     "elapsedSec": round(time.time() - started, 2),
                 }
             )
-            log(f"  {name} failed: {exc}")
+            log(f"  {name} failed: {type(exc).__name__}")
         sleep_politely(1.0)
 
     jobs = dedupe(collected)
+    annotate_jobs(jobs, memberships)
+    coverage = coverage_report(market_reports)
     healthy = len(jobs) >= MIN_HEALTHY_JOBS or (len(jobs) > 0 and not previous_jobs)
 
     if not healthy:
@@ -968,6 +1004,7 @@ def main() -> int:
             "jobCount": len(previous_jobs),
             "preservedLastGood": True,
             "sources": source_reports,
+            "coverage": coverage,
             "jobs": previous_jobs,
             "notes": previous.get("notes")
             or "USA executive cybersecurity roles refreshed daily from public job APIs.",
@@ -975,7 +1012,7 @@ def main() -> int:
         write_payload(payload)
         return 0 if previous_jobs else 1
 
-    status = "ok" if failures == 0 else "partial"
+    status = "ok" if failures == 0 and not coverage["boardsFailed"] and all(r["ok"] for r in market_reports) else "partial"
     payload = {
         "generatedAt": checked_at,
         "lastChecked": checked_at,
@@ -984,11 +1021,12 @@ def main() -> int:
         "jobCount": len(jobs),
         "preservedLastGood": False,
         "sources": source_reports,
+        "coverage": coverage,
         "jobs": jobs,
         "notes": (
             "USA executive cybersecurity roles refreshed daily from public job APIs. "
             "Aggregator listings keep the source URL required by Himalayas, Jobicy, "
-            "Remotive, and Remote OK. ATS boards link to the original posting."
+            "Remotive, and Remote OK. Direct ATS postings are separate. Market labels use current public directory or tracker holdings where successfully retrieved. No exhaustive exchange coverage."
         ),
     }
     write_payload(payload)
