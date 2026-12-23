@@ -1,73 +1,87 @@
 {
-  "generatedAt": "2026-12-22T11:56:28Z",
-  "lastChecked": "2026-12-22T11:56:28Z",
-  "lastUpdated": "2026-12-22T11:56:28Z",
-  "status": "ok",
-  "jobCount": 55,
+  "generatedAt": "2026-12-23T05:18:27Z",
+  "lastChecked": "2026-12-23T05:18:27Z",
+  "lastUpdated": "2026-12-23T05:18:27Z",
+  "status": "partial",
+  "jobCount": 57,
   "preservedLastGood": false,
   "sources": [
+    {
+      "name": "SmartRecruiters",
+      "ok": true,
+      "primary": true,
+      "matched": 1,
+      "elapsedSec": 23.8
+    },
+    {
+      "name": "Workday",
+      "ok": true,
+      "primary": true,
+      "matched": 1,
+      "elapsedSec": 20.79
+    },
     {
       "name": "Himalayas",
       "ok": true,
       "primary": true,
-      "matched": 43,
-      "elapsedSec": 58.85
+      "matched": 44,
+      "elapsedSec": 53.02
     },
     {
       "name": "Jobicy",
       "ok": true,
       "primary": true,
       "matched": 2,
-      "elapsedSec": 4.48
+      "elapsedSec": 4.26
     },
     {
       "name": "Greenhouse",
       "ok": true,
       "primary": true,
       "matched": 5,
-      "elapsedSec": 16.74
+      "elapsedSec": 16.38
     },
     {
       "name": "Lever",
       "ok": true,
       "primary": true,
-      "matched": 6,
-      "elapsedSec": 30.76
+      "matched": 5,
+      "elapsedSec": 29.29
     },
     {
       "name": "Ashby",
       "ok": true,
       "primary": true,
       "matched": 1,
-      "elapsedSec": 7.71
+      "elapsedSec": 7.21
     },
     {
       "name": "Remotive",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 0.08
+      "elapsedSec": 0.1
     },
     {
       "name": "Remote OK",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 0.5
+      "elapsedSec": 0.4
     },
     {
       "name": "Arbeitnow",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 2.59
+      "elapsedSec": 2.6
     },
     {
       "name": "Working Nomads",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 0.62
+      "elapsedSec": 0.09
     },
     {
       "name": "USAJOBS",
@@ -84,7 +98,590 @@
       "elapsedSec": 0.0
     }
   ],
+  "coverage": {
+    "mappedTickers": 34,
+    "scope": "Curated employer career boards only. Unmapped listed companies are not checked; tracker holdings are index proxies. Search caps and failed boards mean no finding is not proof of no vacancy.",
+    "marketSources": [
+      {
+        "group": "Nasdaq-listed",
+        "ok": true,
+        "securityCount": 4276,
+        "source": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt"
+      },
+      {
+        "group": "S&P 500 tracker holding (IVV)",
+        "ok": true,
+        "securityCount": 505,
+        "source": "https://www.ishares.com/us/products/239726/ishares-core-s-p-500-etf/latest-holdings.csv"
+      },
+      {
+        "group": "Dow Jones tracker holding (DIA)",
+        "ok": true,
+        "securityCount": 30,
+        "source": "https://www.ssga.com/library-content/products/fund-data/etfs/us/holdings-daily-us-en-dia.xlsx"
+      }
+    ],
+    "boardsAttempted": 77,
+    "boardsSucceeded": 66,
+    "boardsFailed": 11,
+    "boardsTruncated": 5,
+    "boards": [
+      {
+        "source": "SmartRecruiters",
+        "board": "ServiceNow",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "SmartRecruiters",
+        "board": "WesternDigital",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "SmartRecruiters",
+        "board": "Intuitive",
+        "ok": true,
+        "matched": 0,
+        "truncated": true
+      },
+      {
+        "source": "SmartRecruiters",
+        "board": "AECOM2",
+        "ok": true,
+        "matched": 1,
+        "truncated": true
+      },
+      {
+        "source": "SmartRecruiters",
+        "board": "wabtec",
+        "ok": true,
+        "matched": 0,
+        "truncated": true
+      },
+      {
+        "source": "Workday",
+        "board": "boeing",
+        "ok": false,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Workday",
+        "board": "walmart",
+        "ok": true,
+        "matched": 1,
+        "truncated": true
+      },
+      {
+        "source": "Workday",
+        "board": "chevron",
+        "ok": false,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Workday",
+        "board": "capitalone",
+        "ok": true,
+        "matched": 0,
+        "truncated": true
+      },
+      {
+        "source": "Greenhouse",
+        "board": "topsteptrader",
+        "ok": true,
+        "matched": 2,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "ians",
+        "ok": true,
+        "matched": 1,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "pingcap",
+        "ok": true,
+        "matched": 1,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "gleanwork",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "tractcapitalmanagementlp",
+        "ok": true,
+        "matched": 1,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "accesso",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "triplewhale",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "workatbackbase",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "cloudflare",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "okta",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "datadog",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "stripe",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "gitlab",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "twilio",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "dropbox",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "figma",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "asana",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "mongodb",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "elastic",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "zscaler",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "huntress",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "coalition",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "expel",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "canonical",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "airbnb",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "reddit",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "robinhood",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "coinbase",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "discord",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "lyft",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "pinterest",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "squarespace",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "duolingo",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "grammarly",
+        "ok": false,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "boxinc",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "twitch",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "roblox",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "unity3d",
+        "ok": false,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "epicgames",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Greenhouse",
+        "board": "riotgames",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Lever",
+        "board": "standtogether",
+        "ok": true,
+        "matched": 1,
+        "truncated": false
+      },
+      {
+        "source": "Lever",
+        "board": "jobgether",
+        "ok": true,
+        "matched": 3,
+        "truncated": false
+      },
+      {
+        "source": "Lever",
+        "board": "Way",
+        "ok": true,
+        "matched": 1,
+        "truncated": false
+      },
+      {
+        "source": "Lever",
+        "board": "palantir",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Lever",
+        "board": "netflix",
+        "ok": false,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Lever",
+        "board": "spotify",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Lever",
+        "board": "shopify",
+        "ok": false,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Lever",
+        "board": "twilio",
+        "ok": false,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Lever",
+        "board": "anduril",
+        "ok": false,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Lever",
+        "board": "shieldai",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Ashby",
+        "board": "titan-msp",
+        "ok": true,
+        "matched": 1,
+        "truncated": false
+      },
+      {
+        "source": "Ashby",
+        "board": "notion",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Ashby",
+        "board": "ramp",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Ashby",
+        "board": "linear",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Ashby",
+        "board": "vercel",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Ashby",
+        "board": "openai",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Ashby",
+        "board": "anthropic",
+        "ok": false,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Ashby",
+        "board": "retool",
+        "ok": false,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Ashby",
+        "board": "rippling",
+        "ok": false,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Ashby",
+        "board": "plaid",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Ashby",
+        "board": "vanta",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Ashby",
+        "board": "drata",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Ashby",
+        "board": "supabase",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Ashby",
+        "board": "replit",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Ashby",
+        "board": "mercury",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Ashby",
+        "board": "posthog",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Ashby",
+        "board": "clerk",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      },
+      {
+        "source": "Ashby",
+        "board": "hex",
+        "ok": true,
+        "matched": 0,
+        "truncated": false
+      }
+    ]
+  },
   "jobs": [
+    {
+      "id": "c8d62bc0fd131817",
+      "title": "Information Security Consultant (vCISO)",
+      "company": "FRSecure",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "CISO",
+      "postedAt": "2026-12-22",
+      "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
+      "url": "https://himalayas.app/companies/frsecure/jobs/information-security-consultant-vciso?utm_source=api"
+    },
     {
       "id": "1e3657fd4d69b062",
       "title": "Senior Director Information Security -FedRAMP - Remote",
@@ -94,6 +691,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-12-21",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/akamai-technologies/jobs/senior-director-information-security-fedramp-remote?utm_source=api"
     },
     {
@@ -105,6 +705,9 @@
       "category": "CISO",
       "postedAt": "2026-12-21",
       "source": "Lever",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://jobs.lever.co/jobgether/4e2b0cf2-602a-4eb7-9aa4-cb642a72f7bb"
     },
     {
@@ -116,6 +719,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-12-20",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/stearns-bank-n-a/jobs/sr-director-of-information-security?utm_source=api"
     },
     {
@@ -127,6 +733,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-12-19",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/create-music-group/jobs/vp-information-security?utm_source=api"
     },
     {
@@ -138,6 +747,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-12-19",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/abc-fitness/jobs/head-of-corporate-security?utm_source=api"
     },
     {
@@ -149,6 +761,9 @@
       "category": "CISO",
       "postedAt": "2026-12-19",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/sentra/jobs/field-ciso?utm_source=api"
     },
     {
@@ -160,6 +775,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-12-19",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/phdata/jobs/director-cybersecurity?utm_source=api"
     },
     {
@@ -171,6 +789,9 @@
       "category": "CISO",
       "postedAt": "2026-12-19",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/fortive/jobs/chief-information-security-officer-ciso?utm_source=api"
     },
     {
@@ -182,6 +803,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-12-18",
       "source": "Jobicy",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://jobicy.com/jobs/169744-head-of-security-2"
     },
     {
@@ -193,6 +817,9 @@
       "category": "CISO",
       "postedAt": "2026-12-18",
       "source": "Greenhouse",
+      "sourceType": "direct",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://job-boards.greenhouse.io/tractcapitalmanagementlp/jobs/4332726009"
     },
     {
@@ -204,6 +831,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-12-17",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/tanium/jobs/vp-security-services?utm_source=api"
     },
     {
@@ -215,6 +845,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-12-16",
       "source": "Lever",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://jobs.lever.co/jobgether/5abea869-52ac-4396-a875-47049e53007b"
     },
     {
@@ -226,6 +859,9 @@
       "category": "CISO",
       "postedAt": "2026-12-16",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/arootah/jobs/fractional-chief-information-security-officer-advisor-network?utm_source=api"
     },
     {
@@ -237,6 +873,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-12-16",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/carrot-fertility/jobs/director-information-security?utm_source=api"
     },
     {
@@ -248,6 +887,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-12-16",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/jenzabar/jobs/director-of-information-security?utm_source=api"
     },
     {
@@ -259,6 +901,9 @@
       "category": "CIO",
       "postedAt": "2026-12-16",
       "source": "Lever",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://jobs.lever.co/jobgether/47c141f8-f41e-4c9a-bbde-d9b5f0f23edc"
     },
     {
@@ -270,6 +915,9 @@
       "category": "CISO",
       "postedAt": "2026-12-15",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/vistrada/jobs/virtual-chief-information-security-officer-vciso?utm_source=api"
     },
     {
@@ -281,6 +929,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-12-15",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/pdi-technologies/jobs/head-of-security-network-operations?utm_source=api"
     },
     {
@@ -292,29 +943,10 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-12-15",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/natera/jobs/director-cybersecurity-governance-risk-and-compliance?utm_source=api"
-    },
-    {
-      "id": "de43ab578a4d6385",
-      "title": "Director of Information Security",
-      "company": "Jobgether",
-      "location": "US",
-      "workplace": "onsite",
-      "category": "VP / Head of Security",
-      "postedAt": "2026-12-15",
-      "source": "Lever",
-      "url": "https://jobs.lever.co/jobgether/6f09bf03-3ce1-44d4-b6cb-25c705681e65"
-    },
-    {
-      "id": "c9153a8903652450",
-      "title": "Chief Information Security Officer (CISO)",
-      "company": "Topstep",
-      "location": "Omaha, NE",
-      "workplace": "onsite",
-      "category": "CISO",
-      "postedAt": "2026-12-14",
-      "source": "Greenhouse",
-      "url": "https://job-boards.greenhouse.io/topsteptrader/jobs/8232851003"
     },
     {
       "id": "a4429dfab55f192b",
@@ -325,7 +957,24 @@
       "category": "CISO",
       "postedAt": "2026-12-14",
       "source": "Greenhouse",
+      "sourceType": "direct",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://job-boards.greenhouse.io/topsteptrader/jobs/8232130003"
+    },
+    {
+      "id": "c9153a8903652450",
+      "title": "Chief Information Security Officer (CISO)",
+      "company": "Topstep",
+      "location": "Omaha, NE",
+      "workplace": "onsite",
+      "category": "CISO",
+      "postedAt": "2026-12-14",
+      "source": "Greenhouse",
+      "sourceType": "direct",
+      "ticker": null,
+      "marketGroups": [],
+      "url": "https://job-boards.greenhouse.io/topsteptrader/jobs/8232851003"
     },
     {
       "id": "c64a124109901b28",
@@ -336,6 +985,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-12-12",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/vcluster-labs/jobs/head-of-security?utm_source=api"
     },
     {
@@ -347,6 +999,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-12-11",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/bsi/jobs/head-of-information-security-americas?utm_source=api"
     },
     {
@@ -358,6 +1013,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-12-11",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/ayla-networks/jobs/head-of-information-security-and-compliance?utm_source=api"
     },
     {
@@ -369,6 +1027,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-12-10",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/clearwater/jobs/vice-president-managed-security-services?utm_source=api"
     },
     {
@@ -380,6 +1041,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-12-10",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/hg-insights/jobs/senior-director-information-security?utm_source=api"
     },
     {
@@ -391,6 +1055,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-12-10",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/herodevs-inc/jobs/head-of-security?utm_source=api"
     },
     {
@@ -402,6 +1069,9 @@
       "category": "CISO",
       "postedAt": "2026-12-08",
       "source": "Greenhouse",
+      "sourceType": "direct",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://job-boards.greenhouse.io/pingcap/jobs/4523963009"
     },
     {
@@ -413,6 +1083,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-12-05",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/mastarrec/jobs/vp-security-strategy-cybersecurity-leadership?utm_source=api"
     },
     {
@@ -424,6 +1097,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-12-03",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/ziply-fiber/jobs/director-cyber-security?utm_source=api"
     },
     {
@@ -435,6 +1111,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-12-03",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/hii/jobs/director-of-security-mission-technologies-dir-security-2-31305-mclean-va?utm_source=api"
     },
     {
@@ -446,6 +1125,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-12-02",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/home-depot-u-s-a-inc/jobs/technology-senior-director-cybersecurity?utm_source=api"
     },
     {
@@ -457,6 +1139,9 @@
       "category": "Deputy CISO",
       "postedAt": "2026-12-02",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/ethos/jobs/deputy-ciso?utm_source=api"
     },
     {
@@ -468,6 +1153,9 @@
       "category": "CISO",
       "postedAt": "2026-12-02",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/pingcap/jobs/chief-information-security-officer-part-time?utm_source=api"
     },
     {
@@ -479,6 +1167,9 @@
       "category": "CIO",
       "postedAt": "2026-12-02",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/joyce-university/jobs/chief-information-officer?utm_source=api"
     },
     {
@@ -490,6 +1181,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-12-01",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/stord/jobs/vp-security?utm_source=api"
     },
     {
@@ -501,6 +1195,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-12-01",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/rapidfort-inc/jobs/director-of-cyber-security?utm_source=api"
     },
     {
@@ -512,6 +1209,9 @@
       "category": "CISO",
       "postedAt": "2026-12-01",
       "source": "Greenhouse",
+      "sourceType": "direct",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://job-boards.greenhouse.io/ians/jobs/5311935007"
     },
     {
@@ -523,6 +1223,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-11-30",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/student-choice/jobs/vp-of-information-security?utm_source=api"
     },
     {
@@ -534,6 +1237,9 @@
       "category": "CISO",
       "postedAt": "2026-11-30",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/xerox/jobs/chief-information-security-officer?utm_source=api"
     },
     {
@@ -545,6 +1251,9 @@
       "category": "CISO",
       "postedAt": "2026-11-28",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/innovaccer/jobs/chief-information-security-officer-ciso?utm_source=api"
     },
     {
@@ -556,6 +1265,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-11-27",
       "source": "Lever",
+      "sourceType": "direct",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://jobs.lever.co/Way/6f686752-a895-430e-a3c6-ebea8f1c039d"
     },
     {
@@ -567,6 +1279,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-11-24",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/gaggle-net-inc/jobs/director-of-security-compliance-it?utm_source=api"
     },
     {
@@ -578,6 +1293,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-11-21",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/too-lost/jobs/head-of-information-security?utm_source=api"
     },
     {
@@ -589,6 +1307,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-11-21",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/stn-incorporated/jobs/director-of-cybersecurity-advisory?utm_source=api"
     },
     {
@@ -600,6 +1321,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-11-20",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/planview-gmbh-software-consulting/jobs/vp-information-security?utm_source=api"
     },
     {
@@ -611,6 +1335,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-11-19",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/sheerid/jobs/vice-president-of-information-technology-and-security?utm_source=api"
     },
     {
@@ -622,6 +1349,9 @@
       "category": "CISO",
       "postedAt": "2026-11-19",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/halcyon/jobs/field-ciso?utm_source=api"
     },
     {
@@ -633,6 +1363,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-11-19",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/campusworks-inc/jobs/director-of-information-security-center-of-excellence?utm_source=api"
     },
     {
@@ -644,6 +1377,9 @@
       "category": "CISO",
       "postedAt": "2026-11-19",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/decentralized-masters/jobs/chief-information-security-officer?utm_source=api"
     },
     {
@@ -655,6 +1391,9 @@
       "category": "CISO",
       "postedAt": "2026-11-13",
       "source": "Ashby",
+      "sourceType": "direct",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://jobs.ashbyhq.com/titan-msp/77bdebc5-73cf-45ca-9ced-945aba617a16"
     },
     {
@@ -666,7 +1405,24 @@
       "category": "CISO",
       "postedAt": "2026-11-11",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/matter-health/jobs/chief-information-security-officer?utm_source=api"
+    },
+    {
+      "id": "fa3244be92774a5c",
+      "title": "Sr Director, Cybersecurity Defense & Response (Hybrid - Dallas TX)",
+      "company": "AECOM",
+      "location": "Dallas, TX, USA",
+      "workplace": "onsite",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-10-29",
+      "source": "SmartRecruiters",
+      "sourceType": "direct",
+      "ticker": "ACM",
+      "marketGroups": [],
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000158589269-sr-director-cybersecurity-defense-response-hybrid-dallas-tx-"
     },
     {
       "id": "a5a5f43c179f736c",
@@ -677,6 +1433,9 @@
       "category": "VP / Head of Security",
       "postedAt": "2026-10-27",
       "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://himalayas.app/companies/slate-auto/jobs/director-of-cybersecurity?utm_source=api"
     },
     {
@@ -688,8 +1447,29 @@
       "category": "CISO",
       "postedAt": "2026-10-20",
       "source": "Lever",
+      "sourceType": "direct",
+      "ticker": null,
+      "marketGroups": [],
       "url": "https://jobs.lever.co/standtogether/3ce9581e-0434-4720-962c-e8003096c35e"
+    },
+    {
+      "id": "2146c9a704575f32",
+      "title": "(USA) Senior Director, Information Security",
+      "company": "Walmart",
+      "location": "(USA) ISD Office - DGTC AR BENTONVILLE Home Office",
+      "workplace": "onsite",
+      "category": "VP / Head of Security",
+      "postedAt": null,
+      "source": "Workday",
+      "sourceType": "direct",
+      "ticker": "WMT",
+      "marketGroups": [
+        "Nasdaq-listed",
+        "S&P 500 tracker holding (IVV)",
+        "Dow Jones tracker holding (DIA)"
+      ],
+      "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/XMLNAME--USA--Senior-Director--Information-Security_R-2665658-1"
     }
   ],
-  "notes": "USA executive cybersecurity roles refreshed daily from public job APIs. Aggregator listings keep the source URL required by Himalayas, Jobicy, Remotive, and Remote OK. ATS boards link to the original posting."
+  "notes": "USA executive cybersecurity roles refreshed daily from public job APIs. Aggregator listings keep the source URL required by Himalayas, Jobicy, Remotive, and Remote OK. Direct ATS postings are separate. Market labels use current public directory or tracker holdings where successfully retrieved. No exhaustive exchange coverage."
 }
