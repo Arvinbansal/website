@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T05:18:27Z",
-  "lastChecked": "2026-12-23T05:18:27Z",
-  "lastUpdated": "2026-12-23T05:18:27Z",
+  "generatedAt": "2026-12-23T11:55:49Z",
+  "lastChecked": "2026-12-23T11:55:49Z",
+  "lastUpdated": "2026-12-23T11:55:49Z",
   "status": "partial",
-  "jobCount": 57,
+  "jobCount": 58,
   "preservedLastGood": false,
   "sources": [
     {
@@ -11,77 +11,77 @@
       "ok": true,
       "primary": true,
       "matched": 1,
-      "elapsedSec": 23.8
+      "elapsedSec": 24.33
     },
     {
       "name": "Workday",
       "ok": true,
       "primary": true,
       "matched": 1,
-      "elapsedSec": 20.79
+      "elapsedSec": 23.09
     },
     {
       "name": "Himalayas",
       "ok": true,
       "primary": true,
       "matched": 44,
-      "elapsedSec": 53.02
+      "elapsedSec": 55.41
     },
     {
       "name": "Jobicy",
       "ok": true,
       "primary": true,
       "matched": 2,
-      "elapsedSec": 4.26
+      "elapsedSec": 4.4
     },
     {
       "name": "Greenhouse",
       "ok": true,
       "primary": true,
       "matched": 5,
-      "elapsedSec": 16.38
+      "elapsedSec": 19.16
     },
     {
       "name": "Lever",
       "ok": true,
       "primary": true,
-      "matched": 5,
-      "elapsedSec": 29.29
+      "matched": 6,
+      "elapsedSec": 13.09
     },
     {
       "name": "Ashby",
       "ok": true,
       "primary": true,
       "matched": 1,
-      "elapsedSec": 7.21
+      "elapsedSec": 7.78
     },
     {
       "name": "Remotive",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 0.1
+      "elapsedSec": 0.07
     },
     {
       "name": "Remote OK",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 0.4
+      "elapsedSec": 0.43
     },
     {
       "name": "Arbeitnow",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 2.6
+      "elapsedSec": 2.65
     },
     {
       "name": "Working Nomads",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 0.09
+      "elapsedSec": 0.3
     },
     {
       "name": "USAJOBS",
@@ -480,7 +480,7 @@
         "source": "Lever",
         "board": "jobgether",
         "ok": true,
-        "matched": 3,
+        "matched": 4,
         "truncated": false
       },
       {
@@ -668,6 +668,20 @@
     ]
   },
   "jobs": [
+    {
+      "id": "e4841b0308ecf377",
+      "title": "Vice President, Cybersecurity",
+      "company": "Jobgether",
+      "location": "Canada",
+      "workplace": "onsite",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-23",
+      "source": "Lever",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
+      "url": "https://jobs.lever.co/jobgether/babe70a7-f87d-455a-a357-a6de68f822db"
+    },
     {
       "id": "c8d62bc0fd131817",
       "title": "Information Security Consultant (vCISO)",
