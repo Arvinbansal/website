@@ -98,7 +98,7 @@
           '<p class="label">' +
           escapeHtml(job.category) +
           " · " +
-          escapeHtml(job.source) +
+          escapeHtml(job.source) + (["Greenhouse","Lever","Ashby","Employer career site"].includes(job.source) ? " · Employer board" : " · Discovery source") +
           "</p>" +
           "<h3><a href=\"" +
           escapeAttr(job.url) +
@@ -115,7 +115,7 @@
           "</p>" +
           '<a href="' +
           escapeAttr(job.url) +
-          '" target="_blank" rel="noopener noreferrer">View original posting</a>' +
+          '" target="_blank" rel="noopener noreferrer">View source posting</a>' +
           "</article>"
         );
       })
@@ -134,9 +134,13 @@
     return escapeHtml(value).replace(/'/g, "&#39;");
   }
 
+  function safeJobUrl(value) {
+    try { const url = new URL(value); return url.protocol === "https:" && !url.username && !url.password; } catch { return false; }
+  }
+
   function applyPayload(data) {
     payload = data || {};
-    jobs = Array.isArray(payload.jobs) ? payload.jobs : [];
+    jobs = Array.isArray(payload.jobs) ? payload.jobs.filter(job => job && safeJobUrl(job.url)) : [];
     updatedEl.textContent = payload.lastUpdated
       ? formatDate(String(payload.lastUpdated).slice(0, 10))
       : "—";
@@ -157,6 +161,8 @@
           ".",
         "warn"
       );
+    } else if (payload.lastUpdated && Date.now() - new Date(payload.lastUpdated).getTime() > 48 * 60 * 60 * 1000) {
+      setBanner("This feed has not refreshed in more than 48 hours. Verify listing availability directly with employers.", "warn");
     } else if (!jobs.length) {
       setBanner("No matching USA executive roles were stored in the latest dataset.", "error");
     } else {
