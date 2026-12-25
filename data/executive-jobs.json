@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T11:56:54Z",
-  "lastChecked": "2026-12-24T11:56:54Z",
-  "lastUpdated": "2026-12-24T11:56:54Z",
+  "generatedAt": "2026-12-25T11:52:19Z",
+  "lastChecked": "2026-12-25T11:52:19Z",
+  "lastUpdated": "2026-12-25T11:52:19Z",
   "status": "partial",
-  "jobCount": 55,
+  "jobCount": 54,
   "preservedLastGood": false,
   "sources": [
     {
@@ -11,77 +11,77 @@
       "ok": true,
       "primary": true,
       "matched": 1,
-      "elapsedSec": 26.24
+      "elapsedSec": 23.83
     },
     {
       "name": "Workday",
       "ok": true,
       "primary": true,
-      "matched": 1,
-      "elapsedSec": 19.25
+      "matched": 0,
+      "elapsedSec": 17.09
     },
     {
       "name": "Himalayas",
       "ok": true,
       "primary": true,
       "matched": 43,
-      "elapsedSec": 56.28
+      "elapsedSec": 51.04
     },
     {
       "name": "Jobicy",
       "ok": true,
       "primary": true,
-      "matched": 2,
-      "elapsedSec": 4.71
+      "matched": 1,
+      "elapsedSec": 4.2
     },
     {
       "name": "Greenhouse",
       "ok": true,
       "primary": true,
       "matched": 5,
-      "elapsedSec": 20.99
+      "elapsedSec": 16.49
     },
     {
       "name": "Lever",
       "ok": true,
       "primary": true,
-      "matched": 4,
-      "elapsedSec": 12.28
+      "matched": 5,
+      "elapsedSec": 11.21
     },
     {
       "name": "Ashby",
       "ok": true,
       "primary": true,
       "matched": 1,
-      "elapsedSec": 8.91
+      "elapsedSec": 6.97
     },
     {
       "name": "Remotive",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 0.21
+      "elapsedSec": 0.06
     },
     {
       "name": "Remote OK",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 0.66
+      "elapsedSec": 0.46
     },
     {
       "name": "Arbeitnow",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 3.04
+      "elapsedSec": 2.57
     },
     {
       "name": "Working Nomads",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 0.46
+      "elapsedSec": 0.13
     },
     {
       "name": "USAJOBS",
@@ -122,9 +122,9 @@
       }
     ],
     "boardsAttempted": 77,
-    "boardsSucceeded": 66,
-    "boardsFailed": 11,
-    "boardsTruncated": 5,
+    "boardsSucceeded": 65,
+    "boardsFailed": 12,
+    "boardsTruncated": 4,
     "boards": [
       {
         "source": "SmartRecruiters",
@@ -171,9 +171,9 @@
       {
         "source": "Workday",
         "board": "walmart",
-        "ok": true,
-        "matched": 1,
-        "truncated": true
+        "ok": false,
+        "matched": 0,
+        "truncated": false
       },
       {
         "source": "Workday",
@@ -480,7 +480,7 @@
         "source": "Lever",
         "board": "jobgether",
         "ok": true,
-        "matched": 2,
+        "matched": 3,
         "truncated": false
       },
       {
@@ -669,6 +669,20 @@
   },
   "jobs": [
     {
+      "id": "ecedc8896632890b",
+      "title": "Chief Information Security Officer (CISO)",
+      "company": "Jobgether",
+      "location": "US",
+      "workplace": "onsite",
+      "category": "CISO",
+      "postedAt": "2026-12-24",
+      "source": "Lever",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
+      "url": "https://jobs.lever.co/jobgether/f42271b4-477a-4eda-846a-be79c833612a"
+    },
+    {
       "id": "e4841b0308ecf377",
       "title": "Vice President, Cybersecurity",
       "company": "Jobgether",
@@ -821,20 +835,6 @@
       "ticker": null,
       "marketGroups": [],
       "url": "https://himalayas.app/companies/fortive/jobs/chief-information-security-officer-ciso?utm_source=api"
-    },
-    {
-      "id": "0472ffc7facf40f7",
-      "title": "Head of Security",
-      "company": "Rillet",
-      "location": "Remote - USA",
-      "workplace": "remote",
-      "category": "VP / Head of Security",
-      "postedAt": "2026-12-18",
-      "source": "Jobicy",
-      "sourceType": "aggregator",
-      "ticker": null,
-      "marketGroups": [],
-      "url": "https://jobicy.com/jobs/169744-head-of-security-2"
     },
     {
       "id": "fc5748feef2b088e",
@@ -1423,24 +1423,6 @@
       "ticker": null,
       "marketGroups": [],
       "url": "https://jobs.lever.co/standtogether/3ce9581e-0434-4720-962c-e8003096c35e"
-    },
-    {
-      "id": "2146c9a704575f32",
-      "title": "(USA) Senior Director, Information Security",
-      "company": "Walmart",
-      "location": "(USA) ISD Office - DGTC AR BENTONVILLE Home Office",
-      "workplace": "onsite",
-      "category": "VP / Head of Security",
-      "postedAt": null,
-      "source": "Workday",
-      "sourceType": "direct",
-      "ticker": "WMT",
-      "marketGroups": [
-        "Nasdaq-listed",
-        "S&P 500 tracker holding (IVV)",
-        "Dow Jones tracker holding (DIA)"
-      ],
-      "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/XMLNAME--USA--Senior-Director--Information-Security_R-2665658-1"
     }
   ],
   "notes": "USA executive cybersecurity roles refreshed daily from public job APIs. Aggregator listings keep the source URL required by Himalayas, Jobicy, Remotive, and Remote OK. Direct ATS postings are separate. Market labels use current public directory or tracker holdings where successfully retrieved. No exhaustive exchange coverage."
