@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T11:52:19Z",
-  "lastChecked": "2026-12-25T11:52:19Z",
-  "lastUpdated": "2026-12-25T11:52:19Z",
+  "generatedAt": "2026-12-26T11:46:50Z",
+  "lastChecked": "2026-12-26T11:46:50Z",
+  "lastUpdated": "2026-12-26T11:46:50Z",
   "status": "partial",
   "jobCount": 54,
   "preservedLastGood": false,
@@ -11,49 +11,49 @@
       "ok": true,
       "primary": true,
       "matched": 1,
-      "elapsedSec": 23.83
+      "elapsedSec": 25.5
     },
     {
       "name": "Workday",
       "ok": true,
       "primary": true,
       "matched": 0,
-      "elapsedSec": 17.09
+      "elapsedSec": 20.81
     },
     {
       "name": "Himalayas",
       "ok": true,
       "primary": true,
       "matched": 43,
-      "elapsedSec": 51.04
+      "elapsedSec": 52.45
     },
     {
       "name": "Jobicy",
       "ok": true,
       "primary": true,
-      "matched": 1,
-      "elapsedSec": 4.2
+      "matched": 0,
+      "elapsedSec": 4.54
     },
     {
       "name": "Greenhouse",
       "ok": true,
       "primary": true,
       "matched": 5,
-      "elapsedSec": 16.49
+      "elapsedSec": 17.17
     },
     {
       "name": "Lever",
       "ok": true,
       "primary": true,
       "matched": 5,
-      "elapsedSec": 11.21
+      "elapsedSec": 7.81
     },
     {
       "name": "Ashby",
       "ok": true,
       "primary": true,
       "matched": 1,
-      "elapsedSec": 6.97
+      "elapsedSec": 7.79
     },
     {
       "name": "Remotive",
@@ -67,21 +67,21 @@
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 0.46
+      "elapsedSec": 0.5
     },
     {
       "name": "Arbeitnow",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 2.57
+      "elapsedSec": 2.62
     },
     {
       "name": "Working Nomads",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 0.13
+      "elapsedSec": 0.63
     },
     {
       "name": "USAJOBS",
@@ -122,9 +122,9 @@
       }
     ],
     "boardsAttempted": 77,
-    "boardsSucceeded": 65,
-    "boardsFailed": 12,
-    "boardsTruncated": 4,
+    "boardsSucceeded": 66,
+    "boardsFailed": 11,
+    "boardsTruncated": 5,
     "boards": [
       {
         "source": "SmartRecruiters",
@@ -171,9 +171,9 @@
       {
         "source": "Workday",
         "board": "walmart",
-        "ok": false,
+        "ok": true,
         "matched": 0,
-        "truncated": false
+        "truncated": true
       },
       {
         "source": "Workday",
@@ -668,6 +668,20 @@
     ]
   },
   "jobs": [
+    {
+      "id": "5a73132c82832c0d",
+      "title": "Chief Information Officer",
+      "company": "Oncology Nursing Enterprise",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "CIO",
+      "postedAt": "2026-12-25",
+      "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
+      "url": "https://himalayas.app/companies/oncology-nursing-enterprise/jobs/chief-information-officer?utm_source=api"
+    },
     {
       "id": "ecedc8896632890b",
       "title": "Chief Information Security Officer (CISO)",
@@ -1395,20 +1409,6 @@
       "ticker": "ACM",
       "marketGroups": [],
       "url": "https://jobs.smartrecruiters.com/AECOM2/744000158589269-sr-director-cybersecurity-defense-response-hybrid-dallas-tx-"
-    },
-    {
-      "id": "a5a5f43c179f736c",
-      "title": "Director of Cybersecurity",
-      "company": "Slate",
-      "location": "Remote - USA",
-      "workplace": "remote",
-      "category": "VP / Head of Security",
-      "postedAt": "2026-10-27",
-      "source": "Himalayas",
-      "sourceType": "aggregator",
-      "ticker": null,
-      "marketGroups": [],
-      "url": "https://himalayas.app/companies/slate-auto/jobs/director-of-cybersecurity?utm_source=api"
     },
     {
       "id": "165f46e2d417d484",
