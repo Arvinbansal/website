@@ -6,3 +6,43 @@
 .cio-home .cio-pillar h2{font-size:clamp(1.2rem,1.85vw,1.45rem)}
 .cio-home main h3{font-size:1.28rem}
 .cio-home .replay-copy h3{font-size:clamp(1.3rem,2.3vw,1.8rem)}
+
+/* CIO and executive recruiter homepage: compact, outcome-led evidence. */
+.cio-home .hero .wrap.hero-exec{padding:1.75rem 0 1.55rem;gap:1.75rem}
+.cio-home .hero-exec .lede{max-width:43rem}
+.cio-home .cio-pillar{align-items:flex-start;gap:.7rem;padding:1rem}
+.cio-home .cio-pillar>div{min-width:0}
+.cio-home .cio-pillar .pillar-evidence{color:var(--cio-forest);border-top:1px solid var(--cio-line);padding-top:.55rem;margin:.65rem 0 .5rem;line-height:1.35}
+.cio-home .cio-pillar h2{line-height:1.18}
+.cio-home .cio-kicker{font-size:.69rem;line-height:1.35}
+.cio-home .home-evidence,.cio-home .recruiter-snapshot,.cio-home .home-roadmap,.cio-home .home-recognition{padding:2rem 0}
+.cio-home .home-evidence{background:#edf2e9;border-bottom:1px solid var(--cio-line)}
+.cio-home .home-evidence-grid,.cio-home .home-mandate-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
+.cio-home .evidence-group{background:#fffdf7;border:1px solid var(--cio-line);border-radius:6px;padding:1rem}
+.cio-home .evidence-group h3{margin:0 0 .7rem;color:var(--cio-forest)}
+.cio-home .evidence-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem}
+.cio-home .evidence-stats div{display:flex;flex-direction:column;border-left:2px solid #b7c8b6;padding-left:.6rem}
+.cio-home .evidence-stats b{font:500 clamp(1.5rem,2.8vw,2.25rem)/1.15 Georgia,serif;color:var(--green);white-space:nowrap}
+.cio-home .evidence-stats span,.cio-home .home-scope-note{font-size:.84rem;line-height:1.4;color:var(--soft)}
+.cio-home .home-scope-note{margin:.75rem 0 0}
+.cio-home .home-mandate-grid{margin:1rem 0}
+.cio-home .home-mandate-grid article{padding:.9rem 1rem;background:#e9f1ea;border-left:3px solid var(--green);border-radius:4px}
+.cio-home .home-mandate-grid h3,.cio-home .home-recog-grid h3,.cio-home .home-road-grid h3{margin:0 0 .4rem;color:var(--cio-forest);line-height:1.2}
+.cio-home .home-mandate-grid p{margin:0;font-size:.92rem;line-height:1.45}
+.cio-home .fit-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cio-home .home-roadmap{background:#edf2e9;border-top:1px solid var(--cio-line)}
+.cio-home .home-roadmap-intro{max-width:55rem;margin:.2rem 0 1rem;line-height:1.5;font-size:1rem}
+.cio-home .home-road-grid,.cio-home .home-recog-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
+.cio-home .home-road-grid article,.cio-home .home-recog-grid article{display:flex;flex-direction:column;min-width:0;background:#fffdf7;border:1px solid var(--cio-line);border-radius:5px;padding:1rem}
+.cio-home .home-road-grid article{border-top:3px solid var(--green)}
+.cio-home .home-road-grid p:not(.label),.cio-home .home-recog-grid p:not(.label){font-size:.92rem;line-height:1.45;margin:.4rem 0 .75rem}
+.cio-home .home-road-grid .road-deliverable{border-top:1px solid var(--cio-line);padding-top:.7rem;margin-top:auto;margin-bottom:0;color:var(--cio-forest)}
+.cio-home .home-recog-grid article a{margin-top:auto;font-size:.85rem;font-weight:700}
+.cio-home .home-resource-links,.cio-home .home-recog-links{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;margin-top:1rem;font-size:.88rem;line-height:1.45}
+.cio-home .home-connect{padding:1.75rem 0}
+.cio-home .home-connect .actions{margin-top:0}
+.cio-home .home-connect a:not(.btn){color:#d4eed9}
+@media(max-width:900px){.cio-home .evidence-stats{gap:.4rem}.cio-home .fit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:740px){.cio-home .hero .wrap.hero-exec{padding:1.25rem 0 1.4rem;gap:1rem}.cio-home .home-evidence-grid,.cio-home .home-mandate-grid,.cio-home .home-road-grid,.cio-home .home-recog-grid{grid-template-columns:1fr}.cio-home .home-evidence,.cio-home .recruiter-snapshot,.cio-home .home-roadmap,.cio-home .home-recognition{padding:1.5rem 0}.cio-home .evidence-stats b{font-size:1.65rem}.cio-home .cio-pillar{flex-direction:row}.cio-home .home-connect .actions{margin-top:.3rem}}
+@media(max-width:540px){.cio-home .fit-grid{grid-template-columns:1fr}.cio-home .evidence-stats span{font-size:.78rem}}
+@media(max-width:350px){.cio-home .evidence-stats{grid-template-columns:1fr}.cio-home .evidence-stats b{font-size:1.5rem}}
