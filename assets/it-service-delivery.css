@@ -66,3 +66,18 @@
 .home-stage-player{display:block;aspect-ratio:16/9;width:100%;border:0;background:#161c1a}
 .cio-home .home-media .home-recog-links{margin-top:.65rem;font-size:.8rem}
 @media(max-width:740px){.home-stage-grid{grid-template-columns:1fr;gap:.7rem}.cio-home .home-media{padding:1rem 0}.home-stage-copy{padding:.65rem .75rem}.home-stage-image{max-height:260px}.home-stage-player{max-height:260px}}
+
+/* Enterprise and midmarket leadership: compact evidence, accessible at every viewport. */
+.cio-home .home-builder{padding:1.65rem 0;background:#fffdf7;border-bottom:1px solid var(--cio-line)}
+.cio-home .home-builder .home-mandate-grid{margin:.75rem 0 1.15rem}
+.cio-home .home-builder .home-mandate-grid article{background:#e8f0e7;padding:1rem 1.1rem}
+.cio-home .home-builder .home-mandate-grid .label{font-size:.7rem;margin:0 0 .35rem}
+.cio-home .home-builder .home-mandate-grid h3{font-size:clamp(1.15rem,2vw,1.38rem)}
+.cio-home .home-builder .mandate-proof{border-top:1px solid #b9c9ba;padding-top:.6rem;margin-top:.6rem;font-size:.85rem;color:var(--cio-forest)}
+.cio-home .builder-subtitle{font-size:.73rem;margin:.2rem 0 .55rem}
+.home-builder-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
+.home-builder-grid article{display:flex;flex-direction:column;background:#fff;border:1px solid var(--cio-line);border-top:3px solid var(--green);border-radius:5px;padding:.9rem 1rem;min-width:0}
+.cio-home .home-builder-grid h3{font-size:1.19rem;line-height:1.2;color:var(--cio-forest);margin:0 0 .35rem}
+.home-builder-grid p{font-size:.9rem;line-height:1.45;margin:.25rem 0 .6rem}
+.home-builder-grid a{font-size:.85rem;font-weight:700;margin-top:auto}
+@media(max-width:740px){.cio-home .home-builder{padding:1.35rem 0}.home-builder-grid{grid-template-columns:1fr;gap:.65rem}.cio-home .home-builder .home-mandate-grid article{padding:.85rem .9rem}}
