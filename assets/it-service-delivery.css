@@ -46,3 +46,23 @@
 @media(max-width:740px){.cio-home .hero .wrap.hero-exec{padding:1.25rem 0 1.4rem;gap:1rem}.cio-home .home-evidence-grid,.cio-home .home-mandate-grid,.cio-home .home-road-grid,.cio-home .home-recog-grid{grid-template-columns:1fr}.cio-home .home-evidence,.cio-home .recruiter-snapshot,.cio-home .home-roadmap,.cio-home .home-recognition{padding:1.5rem 0}.cio-home .evidence-stats b{font-size:1.65rem}.cio-home .cio-pillar{flex-direction:row}.cio-home .home-connect .actions{margin-top:.3rem}}
 @media(max-width:540px){.cio-home .fit-grid{grid-template-columns:1fr}.cio-home .evidence-stats span{font-size:.78rem}}
 @media(max-width:350px){.cio-home .evidence-stats{grid-template-columns:1fr}.cio-home .evidence-stats b{font-size:1.5rem}}
+
+/* Visual leadership proof immediately following the executive introduction. */
+.cio-home .home-media{padding:1.1rem 0 1.2rem;border-top:1px solid var(--cio-line);border-bottom:1px solid var(--cio-line);background:#fffdf7}
+.cio-home .home-media .section-title{margin-bottom:.65rem}
+.cio-home .home-media .section-title h2{margin:0}
+.home-stage-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.85rem}
+.home-stage-card{min-width:0;border:1px solid var(--cio-line);border-radius:6px;overflow:hidden;background:#fff}
+.home-stage-image{display:block;position:relative;aspect-ratio:16/9;overflow:hidden;background:#141c1b;color:white}
+.home-stage-image img{display:block;width:100%;height:100%;object-fit:cover}
+.home-stage-google img{object-fit:contain}
+.home-stage-play{display:grid;place-items:center;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:3rem;height:3rem;border-radius:50%;background:rgba(15,43,33,.94);border:2px solid white;color:white;font-size:1.2rem;box-shadow:0 2px 10px #0005}
+.home-stage-image:hover .home-stage-play,.home-stage-image:focus-visible .home-stage-play{background:#1b734b}
+.home-stage-badge{position:absolute;bottom:.55rem;left:.55rem;background:rgba(18,40,33,.92);color:white;border-radius:3px;font-weight:700;font-size:.72rem;padding:.28rem .48rem}
+.home-stage-copy{padding:.65rem .8rem .8rem}
+.home-stage-copy .label{font-size:.68rem;margin:0 0 .25rem}
+.cio-home .home-stage-copy h3{font-size:1.16rem;line-height:1.25;margin:0 0 .4rem;color:var(--cio-forest)}
+.home-stage-copy a{font-weight:700;font-size:.83rem;line-height:1.4}
+.home-stage-player{display:block;aspect-ratio:16/9;width:100%;border:0;background:#161c1a}
+.cio-home .home-media .home-recog-links{margin-top:.65rem;font-size:.8rem}
+@media(max-width:740px){.home-stage-grid{grid-template-columns:1fr;gap:.7rem}.cio-home .home-media{padding:1rem 0}.home-stage-copy{padding:.65rem .75rem}.home-stage-image{max-height:260px}.home-stage-player{max-height:260px}}
