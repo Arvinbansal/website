@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-26T11:46:50Z",
-  "lastChecked": "2026-12-26T11:46:50Z",
-  "lastUpdated": "2026-12-26T11:46:50Z",
+  "generatedAt": "2026-12-27T11:51:12Z",
+  "lastChecked": "2026-12-27T11:51:12Z",
+  "lastUpdated": "2026-12-27T11:51:12Z",
   "status": "partial",
-  "jobCount": 54,
+  "jobCount": 55,
   "preservedLastGood": false,
   "sources": [
     {
@@ -11,77 +11,77 @@
       "ok": true,
       "primary": true,
       "matched": 1,
-      "elapsedSec": 25.5
+      "elapsedSec": 24.92
     },
     {
       "name": "Workday",
       "ok": true,
       "primary": true,
       "matched": 0,
-      "elapsedSec": 20.81
+      "elapsedSec": 20.25
     },
     {
       "name": "Himalayas",
       "ok": true,
       "primary": true,
-      "matched": 43,
-      "elapsedSec": 52.45
+      "matched": 44,
+      "elapsedSec": 53.17
     },
     {
       "name": "Jobicy",
       "ok": true,
       "primary": true,
       "matched": 0,
-      "elapsedSec": 4.54
+      "elapsedSec": 4.33
     },
     {
       "name": "Greenhouse",
       "ok": true,
       "primary": true,
       "matched": 5,
-      "elapsedSec": 17.17
+      "elapsedSec": 21.87
     },
     {
       "name": "Lever",
       "ok": true,
       "primary": true,
       "matched": 5,
-      "elapsedSec": 7.81
+      "elapsedSec": 11.66
     },
     {
       "name": "Ashby",
       "ok": true,
       "primary": true,
       "matched": 1,
-      "elapsedSec": 7.79
+      "elapsedSec": 7.95
     },
     {
       "name": "Remotive",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 0.06
+      "elapsedSec": 0.09
     },
     {
       "name": "Remote OK",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 0.5
+      "elapsedSec": 0.84
     },
     {
       "name": "Arbeitnow",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 2.62
+      "elapsedSec": 2.61
     },
     {
       "name": "Working Nomads",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 0.63
+      "elapsedSec": 0.33
     },
     {
       "name": "USAJOBS",
@@ -668,6 +668,20 @@
     ]
   },
   "jobs": [
+    {
+      "id": "a5a5f43c179f736c",
+      "title": "Director of Cybersecurity",
+      "company": "Slate",
+      "location": "Remote - USA",
+      "workplace": "remote",
+      "category": "VP / Head of Security",
+      "postedAt": "2026-12-26",
+      "source": "Himalayas",
+      "sourceType": "aggregator",
+      "ticker": null,
+      "marketGroups": [],
+      "url": "https://himalayas.app/companies/slate-auto/jobs/director-of-cybersecurity?utm_source=api"
+    },
     {
       "id": "5a73132c82832c0d",
       "title": "Chief Information Officer",
