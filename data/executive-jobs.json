@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T11:51:12Z",
-  "lastChecked": "2026-12-27T11:51:12Z",
-  "lastUpdated": "2026-12-27T11:51:12Z",
+  "generatedAt": "2026-12-28T11:58:38Z",
+  "lastChecked": "2026-12-28T11:58:38Z",
+  "lastUpdated": "2026-12-28T11:58:38Z",
   "status": "partial",
   "jobCount": 55,
   "preservedLastGood": false,
@@ -11,63 +11,63 @@
       "ok": true,
       "primary": true,
       "matched": 1,
-      "elapsedSec": 24.92
+      "elapsedSec": 24.42
     },
     {
       "name": "Workday",
       "ok": true,
       "primary": true,
       "matched": 0,
-      "elapsedSec": 20.25
+      "elapsedSec": 6.72
     },
     {
       "name": "Himalayas",
       "ok": true,
       "primary": true,
       "matched": 44,
-      "elapsedSec": 53.17
+      "elapsedSec": 50.93
     },
     {
       "name": "Jobicy",
       "ok": true,
       "primary": true,
       "matched": 0,
-      "elapsedSec": 4.33
+      "elapsedSec": 6.03
     },
     {
       "name": "Greenhouse",
       "ok": true,
       "primary": true,
       "matched": 5,
-      "elapsedSec": 21.87
+      "elapsedSec": 20.1
     },
     {
       "name": "Lever",
       "ok": true,
       "primary": true,
       "matched": 5,
-      "elapsedSec": 11.66
+      "elapsedSec": 55.34
     },
     {
       "name": "Ashby",
       "ok": true,
       "primary": true,
       "matched": 1,
-      "elapsedSec": 7.95
+      "elapsedSec": 7.54
     },
     {
       "name": "Remotive",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 0.09
+      "elapsedSec": 0.1
     },
     {
       "name": "Remote OK",
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 0.84
+      "elapsedSec": 0.7
     },
     {
       "name": "Arbeitnow",
@@ -81,7 +81,7 @@
       "ok": true,
       "primary": false,
       "matched": 0,
-      "elapsedSec": 0.33
+      "elapsedSec": 0.12
     },
     {
       "name": "USAJOBS",
@@ -105,7 +105,7 @@
       {
         "group": "Nasdaq-listed",
         "ok": true,
-        "securityCount": 4275,
+        "securityCount": 4272,
         "source": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt"
       },
       {
@@ -122,9 +122,9 @@
       }
     ],
     "boardsAttempted": 77,
-    "boardsSucceeded": 66,
-    "boardsFailed": 11,
-    "boardsTruncated": 5,
+    "boardsSucceeded": 65,
+    "boardsFailed": 12,
+    "boardsTruncated": 4,
     "boards": [
       {
         "source": "SmartRecruiters",
@@ -171,9 +171,9 @@
       {
         "source": "Workday",
         "board": "walmart",
-        "ok": true,
+        "ok": false,
         "matched": 0,
-        "truncated": true
+        "truncated": false
       },
       {
         "source": "Workday",
